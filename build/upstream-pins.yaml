@@ -24,7 +24,7 @@
 #   5. Re-run build/pack.sh; smoke test on a real WSL host.
 
 gvisor_tap_vsock:
-  tag: v0.9.0
+  tag: v0.9.1
   commit: 6dbb5d4fa0033356c72a201346f8350594229868
   artifacts:
     gvforwarder:
